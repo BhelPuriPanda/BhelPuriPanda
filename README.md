@@ -24,6 +24,12 @@ Interested in **Learning about the Tech around us and Devloping fast scalable so
 - Preparing for my upcoming **Accenture Elite Engineer Internship (May–July 2027)**.
 - Open to opportunities in Backend Engineering, AI Engineering, and Systems Engineering.
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/BhelPuriPanda/BhelPuriPanda/output/github-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/BhelPuriPanda/BhelPuriPanda/output/github-snake.svg">
+  <img alt="GitHub contribution snake" src="https://raw.githubusercontent.com/BhelPuriPanda/BhelPuriPanda/output/github-snake.svg">
+</picture>
+
 ## 🛠️ Featured Projects
 
 ### FinSentinel — Financial Anomaly Detection Platform
@@ -133,12 +139,6 @@ Contributed to an open-source database project through a WebSocket-to-HTTP long-
 📧 Feel free to reach out if you want to build something together!
 
 ---
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/BhelPuriPanda/BhelPuriPanda/output/github-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/BhelPuriPanda/BhelPuriPanda/output/github-snake.svg">
-  <img alt="GitHub contribution snake" src="https://raw.githubusercontent.com/BhelPuriPanda/BhelPuriPanda/output/github-snake.svg">
-</picture>
 
 ## 🗓️ 3D Contribution Calendar
 ![3D contribution calendar](https://raw.githubusercontent.com/BhelPuriPanda/BhelPuriPanda/main/profile-3d-contrib/profile-night-green.svg)
