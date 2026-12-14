@@ -3,7 +3,7 @@
 ## Hello, I'm Swapnil Verma aka BhelPuriPanda
 
 **Metallurgy student at NIT Rourkela(2024-2028)  I LOVE MINERALS ~ ASAC SCHRADER**.  
-Interested in **Learning about the Tech around us and Devloping fast scalable solutions to everyday problems   ------------ jk i code 4 fun**.
+Interested in **Learning about the Tech around us and Devloping fast scalable solutions to everyday problems, jk i code 4 fun**.
 
 **Competitive Programming and DSA for some dopamine**
 
@@ -79,9 +79,10 @@ Interested in **Learning about the Tech around us and Devloping fast scalable so
 
 ## 🗓️ 3D Contribution Calendar
 ![3D contribution calendar](https://raw.githubusercontent.com/BhelPuriPanda/BhelPuriPanda/main/profile-3d-contrib/profile-night-green.svg)
----
-![GitHub Streak](https://streak-stats.demolab.com?user=BhelPuriPanda&theme=tokyonight)
 
+<div align="center">
+![GitHub Streak](https://streak-stats.demolab.com?user=BhelPuriPanda&theme=tokyonight)
+</div>
 ## 🔥 Top Contributed Repo
 **[BayMax](https://github.com/BhelPuriPanda/BAYMAX-1)**
 **[CLI File Manager](https://github.com/BhelPuriPanda/CLI-FileManager)**
