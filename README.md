@@ -24,12 +24,13 @@ Interested in **Learning about the Tech around us and Devloping fast scalable so
 - Preparing for my upcoming **Accenture Elite Engineer Internship (May–July 2027)**.
 - Open to opportunities in Backend Engineering, AI Engineering, and Systems Engineering.
 
-
+<div align="center">
 <picture align="center">
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/BhelPuriPanda/BhelPuriPanda/output/github-snake-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/BhelPuriPanda/BhelPuriPanda/output/github-snake.svg">
   <img alt="GitHub contribution snake" src="https://raw.githubusercontent.com/BhelPuriPanda/BhelPuriPanda/output/github-snake.svg">
 </picture>
+</div>
 
 ## 🛠️ Featured Projects
 
