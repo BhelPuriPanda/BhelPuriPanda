@@ -145,4 +145,8 @@ Contributed to an open-source database project through a WebSocket-to-HTTP long-
 ## 🗓️ 3D Contribution Calendar
 ![3D contribution calendar](https://raw.githubusercontent.com/BhelPuriPanda/BhelPuriPanda/main/profile-3d-contrib/profile-night-green.svg)
 
+"It works on my machine." — Every engineer, eventually.
 
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=110&section=footer" width="100%"/>
+
+</div>
