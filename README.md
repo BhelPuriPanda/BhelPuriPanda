@@ -85,11 +85,4 @@ Interested in **Learning about the Tech around us and Devloping fast scalable so
 ![GitHub Streak](https://streak-stats.demolab.com?user=BhelPuriPanda&theme=tokyonight)
 
 </div>
-## 🔥 Top Contributed Repo
-**[BayMax](https://github.com/BhelPuriPanda/BAYMAX-1)**
-**[CLI File Manager](https://github.com/BhelPuriPanda/CLI-FileManager)**
-**[Mystry Message](https://github.com/BhelPuriPanda/mystrymsg)**
-**[TypeGame](https://github.com/BhelPuriPanda/TYPEGAME)**
-**[DelTheta](https://github.com/BhelPuriPanda/DelTheta)**
-
 
