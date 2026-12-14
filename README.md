@@ -15,6 +15,56 @@ Interested in **Learning about the Tech around us and Devloping fast scalable so
 
 </div>
 
+
+## 🔭 Current Focus
+- Building deeper foundations in **Computer Networks, Distributed Systems, and Backend Engineering** — understanding how data moves, services communicate, and systems scale.
+- Exploring **AI Engineering** — LLM APIs, RAG pipelines, agents, structured outputs, and integrating AI into real-world applications.
+- Strengthening **System Design** — databases, caching, load balancing, concurrency, fault tolerance, and API architecture.
+- Working on networking and security concepts through hands-on experiments involving **UDP communication, encryption, replay protection, keepalives, and session recovery**.
+- Preparing for my upcoming **Accenture Elite Engineer Internship (May–July 2027)**.
+- Open to opportunities in Backend Engineering, AI Engineering, and Systems Engineering.
+
+## 🛠️ Featured Projects
+
+### FinSentinel — Financial Anomaly Detection Platform
+A financial monitoring platform combining market data, financial news sentiment, and macroeconomic indicators to identify unusual market behaviour. Built an ML pipeline using Isolation Forest and XGBoost with PostgreSQL-backed data storage.
+- **Stack:** Python, FastAPI, PostgreSQL, Pandas, NumPy, Scikit-learn, XGBoost, VADER, yfinance, FRED
+- **Highlights:** 11 features, 5 tickers, 1,255+ stored records
+- **Code:** [GitHub Repository](#)
+
+### GoalCast — Real-Time WebSocket Platform
+A real-time communication platform built around persistent WebSocket connections, enabling concurrent clients to receive live updates.
+- **Stack:** Node.js, TypeScript, WebSockets
+- **Highlights:** 100+ concurrent clients, 500+ updates/minute
+- **Code:** [GitHub Repository](#)
+
+### Turbo Shortener — Cloud-Native URL Shortener
+A cloud-deployed URL shortening service focused on scalable backend architecture, persistent storage, and asynchronous processing.
+- **Stack:** Node.js, PostgreSQL, Google Cloud Run, Cloud SQL, Pub/Sub, Cloud Functions, Docker
+- **Highlights:** Cloud-native deployment, asynchronous event processing, Workload Identity Federation
+- **Code:** [GitHub Repository](#)
+
+### Proxy & Load Balancer
+A hands-on systems project exploring reverse proxying, request forwarding, and load distribution across backend services.
+- **Stack:** Networking, Backend Engineering, Docker
+- **Highlights:** Explored request routing, connection handling, and load-balancing fundamentals
+- **Code:** [GitHub Repository](#)
+
+### ZerithDB — Open Source Contribution
+Contributed to an open-source database project through a WebSocket-to-HTTP long-polling fallback mechanism and request validation.
+- **Stack:** TypeScript, WebSockets, HTTP, Zod
+- **Highlights:** Implemented HTTP long-polling fallback and Zod-based validation
+- **Contribution:** Merged PR #308
+- **Code:** [GitHub Repository](https://github.com/GSSoC-2026/ZerithDB)
+
+## 🎯 Areas of Interest
+- Backend & Distributed Systems
+- Computer Networks & Network Security
+- AI Engineering & LLM Applications
+- Database Systems & System Design
+- Cloud Infrastructure & DevOps
+
+
 ## 💻 Tech Stack
 
 <table>
