@@ -9,6 +9,14 @@ Interested in **Learning about the Tech around us and Devloping fast scalable so
 
 </div>
 
+## 🗓️ 3D Contribution Calendar
+![3D contribution calendar](https://raw.githubusercontent.com/BhelPuriPanda/BhelPuriPanda/main/profile-3d-contrib/profile-night-green.svg)
+
+<div align="center">
+  
+![GitHub Streak](https://streak-stats.demolab.com?user=BhelPuriPanda&theme=tokyonight)
+
+</div>
 
 ## 💻 Tech Stack
 
@@ -84,13 +92,4 @@ Interested in **Learning about the Tech around us and Devloping fast scalable so
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/BhelPuriPanda/BhelPuriPanda/output/github-snake.svg">
   <img alt="GitHub contribution snake" src="https://raw.githubusercontent.com/BhelPuriPanda/BhelPuriPanda/output/github-snake.svg">
 </picture>
-
-## 🗓️ 3D Contribution Calendar
-![3D contribution calendar](https://raw.githubusercontent.com/BhelPuriPanda/BhelPuriPanda/main/profile-3d-contrib/profile-night-green.svg)
-
-<div align="center">
-  
-![GitHub Streak](https://streak-stats.demolab.com?user=BhelPuriPanda&theme=tokyonight)
-
-</div>
 
