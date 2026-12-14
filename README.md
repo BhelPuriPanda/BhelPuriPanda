@@ -1,5 +1,5 @@
 <div align ="center">
-##👋 Hello, I'm Swapnil Verma aka BhelPuriPanda
+#Hello, I'm Swapnil Verma aka BhelPuriPanda
 
 ## 🧑‍🎓 About Me
 **Metallurgy student at NIT Rourkela(2024-2028)  I LOVE MINERALS ~ ASAC SCHRADER**.  
