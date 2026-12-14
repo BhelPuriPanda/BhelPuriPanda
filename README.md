@@ -76,7 +76,7 @@ Interested in **Learning about the Tech around us and Devloping fast scalable so
 </picture>
 
 ## 🗓️ 3D Contribution Calendar
-![3D contribution calendar](https://raw.githubusercontent.com/Shaurya-singh21/Shaurya-singh21/main/profile-3d-contrib/profile-night-green.svg)
+![3D contribution calendar](https://raw.githubusercontent.com/BhelPuriPanda/BhelPuriPanda/main/profile-3d-contrib/profile-night-green.svg)
 ---
 ![GitHub Streak](https://streak-stats.demolab.com?user=BhelPuriPanda&theme=tokyonight)
 
