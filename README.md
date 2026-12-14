@@ -1,3 +1,4 @@
+<div align ="center">
 # 👋 Hello, I'm Swapnil Verma aka BhelPuriPanda
 
 ## 🧑‍🎓 About Me
@@ -5,6 +6,8 @@
 Interested in **Learning about the Tech around us and Devloping fast scalable solutions to everyday problems   ------------ jk i code 4 fun**.
 
 **Competitive Programming and DSA for some dopamine**
+
+</div>
 
 ---
 ## 🛠️ Tech Stack
